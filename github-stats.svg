@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Statistiques GitHub de Tim&#39;s, Rank: C+</title>
-        <desc id="descId">Total d&#39;&#233;toiles: 2, Total des Commits  : 180, Total des PRs: 22, Nombre total d&#39;incidents: 0, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 1</desc>
+        <desc id="descId">Total d&#39;&#233;toiles: 2, Total des Commits  : 200, Total des PRs: 29, Nombre total d&#39;incidents: 0, Contribu&#233; &#224; (l&#39;ann&#233;e derni&#232;re): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 218.82163929270695;
+        stroke-dashoffset: 214.02929971674993;
       }
     }
   
@@ -191,7 +191,7 @@
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >180</text>
+      >200</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -206,7 +206,7 @@
         x="274.01"
         y="12.5"
         data-testid="prs"
-      >22</text>
+      >29</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
